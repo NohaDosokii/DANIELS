@@ -1,0 +1,16 @@
+
+
+
+@media (max-width: 991.98px) {  
+  .about-text {
+    margin-top: 40px; 
+  }/*دي علشان لما كنت بصغر العنوان كان بييجي قريب من الصوره اوي من فوق وده طبيعي لاني عاوزه في الشاشات الكبيره يكون قصاده بالظبط */
+
+   .contact-sec .container {
+    padding-left: 5px;  
+    padding-right: 5px;
+  }
+
+    .contact-sec form .row .col-lg-6:first-child {
+    padding-right: 10px;}
+}

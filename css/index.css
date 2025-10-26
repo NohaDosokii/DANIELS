@@ -1,0 +1,465 @@
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Montserrat", sans-serif;
+}
+
+:root {
+  --main-color: #343434;
+  --sec-color: #748182;
+}
+
+.main-color {
+  color: var(--main-color);
+}
+
+.sec-color {
+  color: var(--sec-color);
+}
+
+/* ------------- */
+/* start of nav */
+html {
+  scroll-padding: 74px;
+}
+
+.navbar-brand {
+  font-weight: 800;
+  font-size: 18px;
+  line-height: 26px;
+  letter-spacing: 2px;
+  /*دي علشان الحروف كانت لازقه في بعض اوي */
+}
+
+.nav-item {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  margin: 0 13px;
+}
+
+.navbar .nav-link,
+.navbar-brand {
+  padding-top: 28px;
+  padding-bottom: 10px;
+}
+
+.navbar .nav-link {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.navbar .nav-link span {
+  display: inline-block;
+  padding-bottom: 2px;
+}
+
+/* عملتها في span علشان كنت عاوزه اعمل البوردر علي قد الكلمه بالظبط */
+.navbar .nav-link.active span {
+  border-bottom: 2px solid #fff;
+}
+
+/*  ده علشان اغير الشكل مع السكرول */
+.navbar.scrolled {
+  background-color: #fff !important;
+  transition: background-color 0.3s ease-in-out;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .nav-link,
+.navbar-brand {
+  padding-top: 15px;
+  padding-bottom: 5px;
+}
+
+.navbar.scrolled .navbar-brand {
+  color: #000 !important;
+}
+
+.navbar.scrolled .nav-link {
+  color: #000 !important;
+}
+
+.navbar.scrolled .nav-link.active span {
+  border-bottom: 2px solid #000;
+}
+
+/* start of header */
+header {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../daniel-images/bg.jpg);
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
+  /* علشان تبقي ثابته خلال السكرول */
+  min-height: 100vh;
+}
+
+header h3 {
+  font-size: 50px;
+  line-height: 55px;
+  font-weight: 800;
+}
+
+.header-content h1,
+.header-content span {
+  font-size: 60px;
+  line-height: 72px;
+}
+
+.header-content h1 {
+  font-weight: 200;
+}
+
+.header-content span {
+  font-weight: 400;
+}
+
+.social-icon {
+  width: 34px;
+  height: 34px;
+  font-size: 14px;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+/* start of about */
+.details-1 {
+  position: relative;
+    display: block; 
+  width: 100%; 
+}
+
+.details-1::before {
+  content: "";
+  position: absolute;
+  left: -33px;
+  bottom: -29px;
+  width: 83%;
+  height: 83%;
+  background-image: radial-gradient(#E5E5E5 1px, transparent 1px);
+  background-size: 10px 10px;
+  z-index: -1;
+}
+
+/*معظم شكل الخطوط مش بيظبط بالظبط غير لما ادي نفس القيم من الcss علشان القيم اكبر من الbs */
+.about-text h3 {
+  font-weight: 800;
+  font-size: 30px;
+}
+
+.about-text span {
+  letter-spacing: 2px;
+  font-size: 14px;
+  line-height: 20px;
+  color: #999999;
+}
+
+.fs-15 {
+  font-size: 15px;
+
+}
+
+.progress {
+  height: 25px;
+  background: linear-gradient(to right, #F0F0F0, #ecebeb);
+  border-radius: 6px;
+  margin-bottom: 30px;
+}
+
+.progress-bar span {
+  letter-spacing: 0;
+  word-spacing: 0;
+  white-space: nowrap;
+}
+
+.progress-bar .update,
+.progress-bar .update2 {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.btn-hover-custom:hover  {
+  background-color: white;
+  color: black !important;
+  border: 1px solid black;
+}
+
+.btn-hover-custom2,
+.btn-hover-custom {
+  transition: all 0.6s ease;
+  font-size: 13px;
+  line-height: 19px;
+}
+
+/* start of services */
+.services-sec  , .clients-sec ,.team-sec{
+  background-color: #F7F7F7;
+}
+
+.main-title h3 {
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 44px;
+}
+/* علشان الخطوط بتاعة العنوان */
+.main-title {
+  position: relative;
+  text-align: center;
+
+}
+.main-title h3 {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 50px;
+  z-index: 10;
+}
+.main-title h3 .line {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 14px;
+  background-image: radial-gradient(#dad6d6 1px, transparent 1px);
+  background-size: 12px 12px;
+  background-repeat: repeat-x;
+  z-index: -1;
+
+}.main-title h3 .line-top {
+  bottom: 70px;
+}
+.main-title h3 .line-middle {
+  bottom: 45px;
+}
+.main-title h3 .line-bottom {
+  bottom: 59px;
+}.card h5{
+  font-size: 18px; line-height: 20px;
+  font-weight: 800;
+} .card p{
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+}
+.icon-box {
+  width: 73px;             
+  height: 73px;
+  background-color: #F7F7F7; 
+  font-size: 25px; 
+  font-weight: 400;      
+  transition: all 0.3s ease;
+}.icon-box i {
+  color: #000;           
+  transition: color 0.6s ease;
+}.card:hover .icon-box ,.service-box:hover .icon-box {
+  background-color: #000;  
+}.card:hover .icon-box i ,
+.service-box:hover .icon-box i {
+  color: #fff;          
+}
+/* start of works-sec */
+.img-details {
+  position: relative;
+  overflow: hidden;
+}
+.img-details .layer {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0.95);
+  border: 4px solid #ccc;
+  opacity: 0;
+  transition: all 1s ease;
+  z-index: 1;
+}
+.img-details .layer-caption {
+  position: absolute;
+  inset: 0;
+  text-align: center;
+  opacity: 0;
+  transition: all 1s ease;
+  color: #000;
+  z-index: 2;
+   transform: translateY(30px); 
+  transition: all 0.4s ease;  
+}
+.img-details:hover .layer,
+.img-details:hover .layer-caption {
+  opacity: 1;
+    transform: translateY(0); 
+}.layer-caption .icon-circle {
+  width: 30px;
+  height: 30px;
+  background-color: #000; 
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  margin: 0 2px;
+  transition: all 0.5s ease;
+  cursor: pointer;
+  font-size: 11px;
+  border: 2px solid transparent; 
+}
+.layer-caption .icon-circle:hover {
+  background-color: #fff; 
+  color: #000; 
+  border: 1px solid black ;
+}
+.layer-caption h5{ font-size: 12px; font-weight: 700; letter-spacing: 2px;}
+.nav-pills .nav-link {
+  color: #222222 !important;
+  font-weight: 700;
+  font-size: 16px;
+  background: none !important;
+  position: relative;
+}
+.nav-pills .nav-link:hover {
+  color: #222222 !important;
+}
+.nav-pills .nav-link.active {
+  color: #222222 !important;
+  font-weight: 700;
+}
+.nav-pills .nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 2px;  
+  width: 60%;  
+  height: 2px;
+  background-color: #222222;
+}.nav-pills .nav-item {
+  margin: 0 2px; 
+}
+/* start of clients sec */
+.slider .img-slide img{
+  width: 19%;
+  border-radius: 50%;
+}.slider p{font-size: 15px; line-height: 24px;}
+.slider h6{font-weight: 600;}
+.slider span{font-size: 12px; font-weight: 600; color: #888888;}
+.carousel-indicators [data-bs-target]{
+background-color: var(--sec-color);
+border-radius: 50%;
+width: 10px; height: 10px;
+margin: 0 7px; 
+}
+/* start of counter */
+ .counter-sec h3{
+  font-size: 30px; font-weight: 900; line-height: 33px;
+ }.counter-sec p{ font-size: 15px; font-weight: 600; line-height: 24px;}
+.counter-sec i{font-size: 30px;}
+
+/* start of team-sec */
+.team-sec {
+  margin-top: 80px; 
+}.team-card {
+  overflow: hidden;
+  transition: all 0.4s ease-in-out;
+}
+.team-img {
+  position: relative;
+  overflow: hidden;}
+
+.team-img img {
+  transition: transform 0.5s ease;
+}
+.team-img:hover img {
+  transform: scale(1.2); }
+.team-img .overlay {
+  position: absolute;
+  top:5px;
+  left: 5px;
+  right: 5px;
+  bottom: 5px;
+  background: rgba(255, 255, 255, 0.95); 
+  opacity: 0;
+  transform: rotateY(130deg);
+  transform-origin: center;
+  transition: transform 0.4s ease-in-out, opacity 0.6s ease;
+}.team-card:hover .overlay {
+  opacity: 1;
+  transform: rotateY(0); 
+}
+.social-icons {
+  display: flex;
+  gap: 13px;
+}.social-icons a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: black;  
+  color: white;     
+  transition: all 0.6s ease;
+}.social-icons a:hover {
+  background: white;   
+  color: black;  border: 1px solid #333; 
+}
+.team-info {
+  background: #5B5B5B; 
+  border-radius: 0 0 5px 5px;
+}.team-info h5{font-size: 25px; line-height: 28px; font-weight: 500;}
+.team-info p{font-size: 20px; line-height: 22px; font-weight: 700;}
+/* start of contact */
+.contact-sec form input,
+.contact-sec form textarea {
+  background: #F7F7F7;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 10px;
+  box-shadow: none;
+}
+
+.contact-sec form input:focus,
+.contact-sec form textarea:focus {
+  background: #F7F7F7;
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+.btn-hover-custom {
+  background-color: #202020;  
+  color: white;           
+ 
+  transition: all 0.6s ease;
+   padding: 10px 40px;   
+  font-size: 13px;
+}
+
+.btn-hover-custom:hover {
+  background-color: white;   
+  color: black !important;   
+  border: 1px solid black;  
+}
+.form-control {
+  font-size: 14px;   
+  padding: 13px 18px; 
+   min-height: 40px 
+      
+}
+.contact-sec .icon-box{
+    width: 60px;             
+  height: 60px;
+  font-size: 22px;
+  
+}
+.contact-sec .container {
+  padding-left: 90px;
+  padding-right: 90px;
+}
+.contact-sec h6{font-size: 16px; line-height: 18px; font-weight: 700;}
+.contact-sec p{font-size: 14px; line-height: 20px; font-weight: 400;}
+.contact-sec form .row .col-lg-6:first-child {
+  padding-right: 20px; 
+}
+/* footer */
+footer{
+  background-color: #1C1C1C;
+}  footer p{font-size: 13px; line-height: 21px; font-weight: 400;}
